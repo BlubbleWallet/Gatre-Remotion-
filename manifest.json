@@ -1,0 +1,15 @@
+{
+  "name": "Gatre Remotion",
+  "short_name": "Gatre",
+  "description": "Tempel kode, lihat hasilnya langsung.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#007aff",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-512.png", "sizes": "192x192 512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
